@@ -1,0 +1,9 @@
+{
+  "name": "SIPENA - Penilaian Guru",
+  "short_name": "SIPENA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f5",
+  "theme_color": "#145c4b",
+  "description": "Aplikasi penilaian dan jurnal pembelajaran SD"
+}
